@@ -1,0 +1,23 @@
+{
+  "name": "abbreviso-bundle",
+  "version": "0.0.0",
+  "description": "Bundle for abbrevIso",
+  "homepage": "https://github.com/larsgw/abbreviso-bundle#readme",
+  "bugs": {
+    "url": "https://github.com/larsgw/abbreviso-bundle/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/larsgw/abbreviso-bundle.git"
+  },
+  "license": "MIT",
+  "author": "Lars Willighagen (https://larsgw.github.io/)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "abbreviso": "github:marcinwrochna/abbrevIso#52b8309"
+  }
+}
