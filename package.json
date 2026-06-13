@@ -19,5 +19,9 @@
   },
   "dependencies": {
     "abbreviso": "github:marcinwrochna/abbrevIso#52b8309"
+  },
+  "devDependencies": {
+    "webpack": "^5.107.2",
+    "webpack-cli": "^7.0.3"
   }
 }
